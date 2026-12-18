@@ -177,6 +177,15 @@ r2-router/
 └── pyproject.toml
 ```
 
+## RouterArena Resubmission (November 2026)
+
+The RouterArena pipeline in `routerarena_v2/` replaces the earlier submission in `reproduce/routerarena*.sh` and
+`scripts/`. That submission fit a KNN router on RouterArena's `sub_10` split and was removed from the leaderboard
+([RouteWorks/RouterArena#258](https://github.com/RouteWorks/RouterArena/issues/258)). The new router is trained only
+on public datasets that are not part of RouterArena. The resubmission is
+[RouteWorks/RouterArena#284](https://github.com/RouteWorks/RouterArena/pull/284). See
+[`routerarena_v2/README.md`](routerarena_v2/README.md).
+
 ## R2-Bench Dataset
 
 The training data for R2-Router is available as the **R2-Bench** dataset:
